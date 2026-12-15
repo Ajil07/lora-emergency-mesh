@@ -1,0 +1,5 @@
+Timestamp,Src,Dst,MsgID,TTL,RSSI_dBm,SNR_dB,Message
+2026-12-15 21:42:15,1,3,101,2,-72,8.5,Medical kit needed at Block B
+2026-12-15 21:42:15,2,3,102,3,-85,4.0,Water supply confirmed at canteen
+2026-12-15 21:42:15,1,3,103,1,-98,-2.5,Relay signal check near auditorium
+2026-12-15 21:42:15,3,1,104,2,-79,6.2,Base camp acknowledged alert
