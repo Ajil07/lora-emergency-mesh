@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "LoRa Mesh Team",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp1", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -80, "left": -10, "attrs": { "color": "cyan" } },
+    { "type": "wokwi-led", "id": "led2", "top": -80, "left": 45, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-led", "id": "led3", "top": -80, "left": 100, "attrs": { "color": "limegreen" } }
+  ],
+  "connections": [
+    [ "esp1:D22", "esp1:D18", "blue", [] ],
+    [ "esp1:D19", "esp1:D21", "orange", [] ],
+    [ "esp1:D2", "led1:A", "cyan", [] ],
+    [ "led1:C", "esp1:GND.1", "black", [] ],
+    [ "esp1:D4", "led2:A", "yellow", [] ],
+    [ "led2:C", "esp1:GND.1", "black", [] ],
+    [ "esp1:D5", "led3:A", "green", [] ],
+    [ "led3:C", "esp1:GND.1", "black", [] ]
+  ]
+}
